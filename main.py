@@ -1,27 +1,42 @@
-# Завдання 1: видалити всі цифри з рядка
-text = input("Введіть рядок: ")
+```python
+# 1
+text = "привіт мене звати Андрій"
+slova = text.split()
 
-result = ""
-for symbol in text:
-    if not symbol.isdigit():
-        result = result + symbol
-
-print("Рядок без цифр:", result)
+for i, x in enumerate(slova):
+    print(i + 1, x)
 
 
-# Завдання 2: яка літера найчастіше зустрічається у прізвищі
-surname = input("Введіть ваше прізвище: ").lower()
+# 2
+a = [1, 2, 1, 3, 2, 4]
+b = []
 
-counts = {}
-for letter in surname:
-    if letter.isalpha():
-        if letter in counts:
-            counts[letter] += 1
-        else:
-            counts[letter] = 1
+for i, x in enumerate(a):
+    if x not in b:
+        b.append(x)
+        print(i)
 
-if len(counts) == 0:
-    print("У прізвищі немає літер")
-else:
-    best_letter = max(counts, key=counts.get)
-    print("Найчастіша літера:", best_letter, "- зустрічається", counts[best_letter], "раз(и)")
+print(b)
+
+# 3
+a = ["Європа", "Азія"]
+a.append("Африка")
+a.append("Австралія")
+a.append("Антарктида")
+a.append("Північна Америка")
+a.append("Південна Америка")
+
+a.sort()
+print(a)
+
+# 4
+a = [["Андрій", "Іванов"], ["Олег", "Петренко"], ["Андрій", "Коваль"]]
+
+b = 0
+
+for x in a:
+    if x[0] == "Андрій":
+        b = b + 1
+
+print(b)
+```
